@@ -1,0 +1,21 @@
+{
+  "name": "tripwire",
+  "version": "0.1.0",
+  "description": "Read-only Solana meme-token safety signal evaluator, powered by CoinGecko's Onchain (GeckoTerminal) API, RugCheck, and pump.fun's public creator-history API.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "tripwire": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "vitest run",
+    "cli": "tsx src/cli.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "tsx": "^4.19.2",
+    "vitest": "^2.1.8",
+    "@types/node": "^22.10.2"
+  }
+}
